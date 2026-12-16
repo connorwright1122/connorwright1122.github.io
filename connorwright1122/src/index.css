@@ -95,6 +95,10 @@ a:hover {
   text-decoration: underline;
 }
 
+a.conator-link {
+  text-decoration: underline;
+}
+
 
 p {
   font-family: 'Outfit', sans-serif;
@@ -360,6 +364,26 @@ nav {
   margin: 0;
   padding-bottom: 8px;
   /*mix-blend-mode: difference;*/
+}
+
+.project-item-info.project-item-text-only {
+  width: 385px;
+  max-width: min(100%, 90vw);
+}
+
+.project-status {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 7px;
+  border: 1px solid currentColor;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (max-width: 1284px) {
+  .project-item-info.project-item-text-only {
+    width: 355px;
+  }
 }
 
 .project-item-info h4 {

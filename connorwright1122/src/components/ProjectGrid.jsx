@@ -18,12 +18,13 @@ export default function ProjectGrid({items}) {
                             {item.social_url && (
                                 <SocialLinkPreview url={item.social_url} />
                             )}
-                            {!item.social_url && (
+                            {!item.social_url && item.img && (
                                 <div className="project-item"  id='project-img' style={{ backgroundImage: `url(${item.img})` }}></div>
                             )}
                             
-                            <div className="project-item-info">
+                            <div className={item.img || item.social_url ? 'project-item-info' : 'project-item-info project-item-text-only'}>
                                 <h3>{item.title}</h3>
+                                {item.inDevelopment && <span className="project-status">In development</span>}
                                 {item.details &&
                                     Object.entries(item.details).map(([key, value]) => (
                                     <p key={key}>{String(value)}</p>

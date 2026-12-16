@@ -1,5 +1,17 @@
 export const vfxData = [
     {
+        title: 'Major Changes',
+        img: 'https://conatormedia.com/assets/Projects/Video/Major%20Changes/Poster/MCPoster.png',
+        link: 'https://conatormedia.com/#cinema',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            date: '2027',
+            role: 'Director',
+            description: 'A feature-length comedy-drama mockumentary about two college students racing to finish their bucket list before graduation.',
+        }
+    },
+    {
         title: 'SIMILIS',
         img: '/assets/images/experience/hirez-logo.jpeg',
         //link: 'https://films.buzzstudios.org/fireandsound',

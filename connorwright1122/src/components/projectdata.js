@@ -205,6 +205,89 @@ export const experienceData = [
   
 export const projectData = [
     {
+        title: 'BiPack Glow',
+        img: 'https://conatormedia.com/assets/Projects/Software/bipack/bipack-anime-after.png',
+        link: 'https://conatormedia.com/bipack-glow',
+        details: {
+            origin: 'Conator Media',
+            tools: 'DaVinci Resolve, Blender',
+            description: 'An effect that recreates the optical glow and underlighting of 1990s cel-shaded anime.',
+        }
+    },
+    {
+        title: 'PlotPlat',
+        link: 'https://plot.conatormedia.com/',
+        details: {
+            origin: 'Conator Media',
+            description: 'A visual screenwriting board for organizing story beats, scenes, and character arcs.',
+        }
+    },
+    {
+        title: 'Stille | Image to Ambient Music Generator',
+        link: 'https://ambient.conatormedia.com/',
+        details: {
+            origin: 'Conator Media',
+            description: 'Generates ambient music from visual properties of images and videos.',
+        }
+    },
+    {
+        title: 'The Ancestors Are Watching',
+        link: 'https://connorwright1122.github.io/ARtlanta-landing-page/',
+        details: {
+            origin: 'Altera ARtlanta',
+            date: '2026',
+            description: 'A mobile AR installation exploring Taíno history, culture, and contemporary legacy.',
+            award1: 'Winner — Altera ARtlanta 2026',
+        }
+    },
+    {
+        title: 'Speakit',
+        link: 'https://conatormedia.com/#speakit-title',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            description: 'Combines text-to-speech engines for multi-character screenplay table reads and game dialogue prototypes.',
+        }
+    },
+    {
+        title: 'Blender Lifesaver',
+        link: 'https://conatormedia.com/#lifesaver-title',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            tools: 'Blender',
+            description: 'Warns artists about potentially expensive or risky operations, including dense booleans and complex modifier stacks.',
+        }
+    },
+    {
+        title: 'Fake Site Suite',
+        link: 'https://conatormedia.com/#fake-sites-title',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            description: 'Configurable fictional websites for actors to use during live performances.',
+        }
+    },
+    {
+        title: 'Improv Editing',
+        link: 'https://conatormedia.com/#improv-editing-title',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            description: 'An editing workflow that uses audio transcription to organize footage shot without a slate.',
+        }
+    },
+    {
+        title: '90s Anime NPR',
+        link: 'https://conatormedia.com/#anime-npr-title',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            tools: 'Blender',
+            description: 'A non-photorealistic rendering add-on that combines cel shading and post-processing for a 1990s anime look.',
+        }
+    },
+    {
         title: 'KinoPilot - AR Filmmaking',
         img: '/assets/images/projects/KinoPilot.png',
         link: 'https://devpost.com/software/ar-script-supervisor',
@@ -363,7 +446,7 @@ export const projectData = [
     },
 
     {
-        title: 'anim2spritesheet',
+        title: 'animation2pixel',
         img: '/assets/images/projects/anim2spritesheet-cover-2.jpg',
         link: 'https://github.com/connorwright1122/anim2spritesheet',
         details: {
@@ -544,6 +627,26 @@ export const projectData = [
 ];
   
 export const gamedevData = [
+    {
+        title: 'Kaijumo',
+        link: 'https://conatormedia.com/#interactive',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            date: '2026',
+            description: 'A co-op physics-based mecha versus kaiju game for PC with procedural animation, creatures, and environments.',
+        }
+    },
+    {
+        title: 'The Banana Stanza',
+        link: 'https://conatormedia.com/#interactive',
+        inDevelopment: true,
+        details: {
+            origin: 'Conator Media',
+            date: '2026',
+            description: 'A desktop companion that types alongside you and turns the words it generates into daily poetry prompts.',
+        }
+    },
     {
         title: 'Slalomonella',
         img: '/assets/images/extras/gamedev/salmon.png',

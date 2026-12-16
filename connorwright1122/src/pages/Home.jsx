@@ -13,6 +13,7 @@ export default function Home() {
                 <div className="centered">
                     <h1>Connor Wright</h1>
                     <p>Developer | Designer | Part-Time Visionary</p>
+                    <p><a className="conator-link" href="https://conatormedia.com/">Conator Media</a></p>
                 </div>
             </div>
 
